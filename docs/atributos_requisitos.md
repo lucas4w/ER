@@ -50,4 +50,5 @@
 | RF34 | Anunciar o time vencedor ao final | Alta | Funcional | Fecha a partida de forma clara para todos | Baixa |
 | RF35 | Chat geral restrito ao Dia | Média | Funcional | Permite discussão apenas no momento adequado | Média |
 | RF36 | Chat privado entre jogadores | Média | Funcional | Permite alianças e blefes mais elaborados | Média |
-| RF37 | Interface clara (fase, jogadores, ações) | Alta | Funcional | Reduz confusão e erros de usabilidade | Média |
+| RF37 | Chat privado entre jogadores | Média | Funcional | Permite alianças e blefes mais elaborados | Média |
+| RF38 | Interface clara (fase, jogadores, ações) | Alta | Funcional | Reduz confusão e erros de usabilidade | Média |
