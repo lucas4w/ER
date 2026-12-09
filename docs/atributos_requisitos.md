@@ -52,3 +52,12 @@
 | RF36 | Chat privado entre jogadores | Média | Funcional | Permite alianças e blefes mais elaborados | Média |
 | RF37 | Chat privado entre jogadores | Média | Funcional | Permite alianças e blefes mais elaborados | Média |
 | RF38 | Interface clara (fase, jogadores, ações) | Alta | Funcional | Reduz confusão e erros de usabilidade | Média |
+| RNF01 | Resolução de ações noturnas em menos de 2 segundos | Alta | Não Funcional | Mantém a fluidez da partida mesmo com 16 jogadores | Média |
+| RNF02 | Contabilização de votos em menos de 1 segundo | Média | Não Funcional | Evita espera perceptível na fase de votação | Baixa |
+| RNF03 | Jogador compreende a fase atual em ≤ 1 minuto | Média | Não Funcional | Reduz a curva de aprendizado para novos jogadores | Média |
+| RNF04 | Regras e habilidades sempre acessíveis | Média | Não Funcional | Diminui dúvidas e aumenta a autonomia do jogador | Baixa |
+| RNF05 | Sigilo de papéis e resultados de ações privadas | Alta | Não Funcional | Protege a informação privilegiada de cada jogador | Alta |
+| RNF6 | Impedir submissão de ação em nome de outro jogador | Alta | Não Funcional | Garante autenticidade e segurança das ações | Média |
+| RNF7 | Facilidade de adicionar novos papéis (modularidade) | Média | Não Funcional | Permite evolução do jogo com baixo impacto no código existente | Média |
+| RNF8 | Manter suíte de testes para regras críticas | Alta | Não Funcional | Reduz regressões ao alterar o GameEngine | Média |
+| RNF9 | Comunicação em tempo real via WebSocket | Alta | Não Funcional | Necessária para sincronização de estado, eventos e chat | Alta |
